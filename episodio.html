@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- PROTÓTIPO: remover a linha abaixo no lançamento para o Google indexar o site -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Videocast · Do Complexo Tecelagem Parahyba ao Parque Roberto Burle Marx · APBM</title>
+  <meta name="claude:search" content="Modelo de página de episódio de videocast de uma série documental sobre patrimônio arquitetônico. Mostra player, pergunta central do episódio, capítulos, transcrição, ficha do convidado e navegação entre episódios, em verde-escuro e terracota.">
+  <meta name="description" content="Videocast do projeto documental da Associação Parque Burle Marx sobre o Complexo da Tecelagem Parahyba e o Parque Roberto Burle Marx.">
+  <meta name="theme-color" content="#2b4c49">
+  <link rel="icon" href="assets/sigla-apbm.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500&family=Montserrat:wght@400;500;600&family=Urbanist:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<div class="faixa-apbm">
+  <div class="container">
+    <nav class="trilha" aria-label="Trilha">
+      <a href="https://apbmsjc.org/">apbmsjc.org</a><span>/</span><a href="index.html">documentário</a><span>/</span>videocasts
+    </nav>
+    <a href="https://apbmsjc.org/">← Voltar ao site da APBM</a>
+  </div>
+</div>
+
+<header class="topo">
+  <div class="container">
+    <a class="marca" href="index.html" aria-label="Início do projeto">
+      <img src="assets/sigla-apbm.svg" alt="APBM" width="110" height="35">
+      <span class="divisor" aria-hidden="true"></span>
+      <span class="projeto">Documentário<br>&amp; Videocasts</span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="index.html#projeto">O projeto</a>
+      <a href="index.html#documentario">Documentário</a>
+      <a class="ativo" href="index.html#videocasts">Videocasts</a>
+      <a href="index.html#personagens">Personagens</a>
+      <a href="index.html#acervo">Acervo</a>
+      <a href="index.html#lancamento">Lançamento</a>
+    </nav>
+  </div>
+</header>
+
+<main data-episodio>
+  <section class="ep-hero">
+    <div class="container">
+      <a class="voltar" href="index.html#videocasts">← Todos os videocasts</a>
+      <div class="ep-hero-grade">
+        <div class="player ep-player" data-player>
+          <span class="thumb-picto" data-ep-picto></span>
+          <button class="player-btn" aria-label="Assistir ao episódio">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="player-info">
+            <h3>Videocast completo · ~60 min</h3>
+            <span class="tag">Em produção</span>
+          </div>
+          <div class="player-aviso" role="status">O episódio será publicado aqui. No site final, este espaço recebe o vídeo do YouTube.</div>
+        </div>
+        <div>
+          <p class="rotulo" data-ep-rotulo>Videocast</p>
+          <h1 data-ep-titulo>Episódio</h1>
+          <p class="lead" data-ep-resumo></p>
+          <div class="plataformas" style="margin-top:24px">
+            <a class="plataforma" href="#" aria-disabled="true">YouTube</a>
+            <a class="plataforma" href="#" aria-disabled="true">Spotify</a>
+            <a class="plataforma" href="#" aria-disabled="true">Apple Podcasts</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container ep-corpo">
+    <div>
+      <p class="rotulo">A pergunta do episódio</p>
+      <blockquote class="pergunta-central grande"><p data-ep-pergunta></p></blockquote>
+
+      <h2>Capítulos</h2>
+      <ol class="capitulos">
+        <li><time>00:00</time><span>Abertura e apresentação</span></li>
+        <li><time>04:30</time><span>Primeiro contato com o complexo</span></li>
+        <li><time>18:10</time><span>O olhar do especialista</span></li>
+        <li><time>36:45</time><span>O parque hoje</span></li>
+        <li><time>51:20</time><span>O que pode ser</span></li>
+      </ol>
+      <p class="nota" style="margin-top:-28px; margin-bottom:32px"><span class="nota-prototipo">Exemplo</span> Os capítulos são preenchidos depois da edição.</p>
+
+      <details class="transcricao">
+        <summary>Transcrição completa</summary>
+        <p>A transcrição do episódio fica disponível aqui, para acessibilidade e para que buscadores encontrem o conteúdo da conversa.</p>
+      </details>
+    </div>
+
+    <aside class="lateral">
+      <div class="caixa">
+        <h3>Convidado</h3>
+        <div data-ep-pessoa></div>
+      </div>
+      <div class="caixa">
+        <h3>Ficha</h3>
+        <dl class="ficha ficha-clara">
+          <div><dt>Produção</dt><dd>Estúdios Brasa</dd></div>
+          <div><dt>Realização</dt><dd>Associação Parque Burle Marx</dd></div>
+          <div><dt>Duração</dt><dd>Cerca de 60 minutos</dd></div>
+        </dl>
+      </div>
+      <div>
+        <p class="rotulo">Outros episódios</p>
+        <div class="mini-eps" data-ep-outros></div>
+      </div>
+    </aside>
+  </div>
+
+  <nav class="navega-ep" aria-label="Navegação entre episódios" data-ep-nav></nav>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-grade">
+    <div>
+      <img class="logo" src="assets/logo-apbm-claro.svg" alt="Associação Parque Burle Marx" width="180" height="100">
+      <p>Desde 1999, a sociedade civil cuidando do patrimônio histórico, paisagístico e ambiental do Parque da Cidade Roberto Burle Marx.</p>
+    </div>
+    <div>
+      <h4>Projeto</h4>
+      <ul>
+        <li><a href="index.html#projeto">O projeto</a></li>
+        <li><a href="index.html#documentario">Documentário</a></li>
+        <li><a href="index.html#videocasts">Videocasts</a></li>
+        <li><a href="index.html#arquivo">Arquivo de pesquisa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>APBM</h4>
+      <ul>
+        <li><a href="https://apbmsjc.org/">Site da associação</a></li>
+        <li><a href="#">Associe-se</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Acompanhe</h4>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">Spotify</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rodape-base">
+    <div class="container">
+      <span>© Associação Parque Burle Marx · São José dos Campos, SP</span>
+      <span>Protótipo de navegação · dezembro de 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/dados.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
